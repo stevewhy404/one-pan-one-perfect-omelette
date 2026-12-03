@@ -15,7 +15,7 @@ RECIPE = (
     "Beat eggs, milk, salt and pepper 20 seconds until just streaky. "
     "Melt butter in a 20 cm non-stick pan over medium-low heat until foaming, "
     "about 45 seconds. Pour in eggs, stir 20 seconds, then leave undisturbed "
-    "60 seconds. Scatter cheese and ham over one half, fold, slide onto a warm "
+    "60 seconds until the edges just set. Scatter cheese and ham over one half, fold, slide onto a warm "
     "plate after 30 seconds. Total: under 4 minutes.\n"
     "\n"
     "Variations: (1) Mushroom and thyme: swap ham for 3 tbsp sauteed mushrooms "
@@ -24,7 +24,7 @@ RECIPE = (
     "\n"
     "Tips: (1) Medium-low heat keeps it golden, never brown. (2) Take the pan "
     "off the heat 30 seconds early; residual heat finishes the eggs fluffy. "
-    "(3) Cold butter foams slower and browns less.\n"
+    "(3) Grate the Gruyere fine so it melts in seconds, not in cold shreds.\n"
     "\n"
     "It is done when it still looks slightly underdone \u2014 that is the whole secret."
 )
